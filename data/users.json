@@ -13,5 +13,13 @@
     "role": "admin",
     "passwordHash": "pbkdf2$120000$qyrFuY0aTUZ9K3/xjoahCA==$sjJVHyyhqd/Bu72st4bZEvPBNKV5kRaF5IhwuuzLP6I=",
     "updatedAt": "2026-10-20T15:46:11.856Z"
+  },
+  "mbometon@mesoestetic.com": {
+    "email": "mbometon@mesoestetic.com",
+    "name": "Marc Bometon",
+    "allowed": true,
+    "role": "admin",
+    "passwordHash": "pbkdf2$120000$t8scYtCx9fZf9n1y45lAEQ==$vtd5xRjlW7766/IO6mOYaPhLkqXUTzMvcZqSmUF2b7Y=",
+    "updatedAt": "2026-12-16T15:52:06.762Z"
   }
 }
