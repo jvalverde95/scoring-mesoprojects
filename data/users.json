@@ -1,10 +1,12 @@
 {
   "jvalverde@mesoestetic.com": {
     "email": "jvalverde@mesoestetic.com",
-    "name": "Administrador",
+    "name": "Joan",
     "allowed": true,
     "role": "admin",
-    "importedAt": "2026-10-20T15:46:09.902Z"
+    "importedAt": "2026-10-20T15:46:09.902Z",
+    "passwordHash": "pbkdf2$120000$w+ClDBgiGEvLT30gKDzePA==$fGjA1JtTzX5yLA59LPq4mmEfYfZakZR2mym1gkbZyK8=",
+    "updatedAt": "2026-12-18T14:28:48.888Z"
   },
   "ccano@mesoestetic.com": {
     "email": "ccano@mesoestetic.com",
